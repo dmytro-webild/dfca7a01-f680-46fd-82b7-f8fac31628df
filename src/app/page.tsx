@@ -200,7 +200,7 @@ export default function LandingPage() {
         {
           title: "Contact",          items: [
             { label: "info@kumba.com", href: "mailto:info@kumba.com" },
-            { label: "555-0123", href: "tel:5550123" }
+            { label: "+44 20 8509 7370", href: "tel:+442085097370" }
           ]
         }
       ]}
