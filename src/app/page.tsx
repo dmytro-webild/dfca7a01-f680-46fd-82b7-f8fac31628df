@@ -81,7 +81,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/event-hall-furniture-brown-white-colors_114579-2230.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/event-hall-furniture-brown-white-colors_114579-2230.jpg?_wi=1"
       mediaAnimation="slide-up"
       avatars={[
         {
@@ -140,7 +140,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="A Memorable Experience"
       description="At Kumba Buffet & Restaurant, every meal is a story. From our carefully curated flavors to the attentive care of our team, we craft moments that linger long after the final bite."
-      imageSrc="http://img.b2bpic.net/free-photo/business-couple-talking-waitress-while-choosing-order-from-menu-restaurant_637285-8925.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/business-couple-talking-waitress-while-choosing-order-from-menu-restaurant_637285-8925.jpg?_wi=1"
     />
   </div>
 
@@ -167,7 +167,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/event-hall-furniture-brown-white-colors_114579-2230.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/event-hall-furniture-brown-white-colors_114579-2230.jpg?_wi=2",
           imageAlt: "gourmet appetizer plate",
         },
         {
@@ -187,7 +187,7 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/business-couple-talking-waitress-while-choosing-order-from-menu-restaurant_637285-8925.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-couple-talking-waitress-while-choosing-order-from-menu-restaurant_637285-8925.jpg?_wi=2",
           imageAlt: "gourmet appetizer plate",
         },
         {
@@ -207,7 +207,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-large-tube-pasta-with-chicken-cherry-tomato-with-chopped-parsley_141793-1840.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-large-tube-pasta-with-chicken-cherry-tomato-with-chopped-parsley_141793-1840.jpg?_wi=1",
           imageAlt: "gourmet appetizer plate",
         },
       ]}
@@ -228,7 +228,7 @@ export default function LandingPage() {
           name: "Truffle Pasta",
           price: "$32",
           variant: "Gourmet",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-large-tube-pasta-with-chicken-cherry-tomato-with-chopped-parsley_141793-1840.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-large-tube-pasta-with-chicken-cherry-tomato-with-chopped-parsley_141793-1840.jpg?_wi=2",
         },
         {
           id: "p2",
